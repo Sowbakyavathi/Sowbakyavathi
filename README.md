@@ -1,24 +1,23 @@
 # Hi 👋, I'm Sowbakyavathi
 
-### Artificial Intelligence & Data Science Student | Aspiring AI Engineer
+### Artificial Intelligence & Data Science Undergraduate | Aspiring AI Engineer
 
 🎓 B.Tech Artificial Intelligence & Data Science Student at KIT, Coimbatore.
 
-💻 Interested in Artificial Intelligence, Machine Learning, Problem Solving and Web Development.
+💡 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Problem Solving.
 
-🌱 Currently strengthening my Python, Java, Data Structures and Algorithms skills.
-
-🚀 Building practical projects and continuously learning new technologies.
+🌱 Continuously learning and building practical projects in AI and software development.
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
-- 💡 Interested in developing real-world technology solutions.
-- 🧠 Practicing DSA and solving coding challenges.
-- 🌱 Exploring AI, Machine Learning and Full Stack Development.
-- 🎯 Goal: To become a skilled AI Engineer.
+- 💻 Interested in developing real-world AI and software solutions.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Building projects to strengthen my technical knowledge.
+- 🎯 Aspiring to become an AI Engineer.
 
 ---
 
@@ -26,11 +25,11 @@
 
 **Programming Languages**
 
-Python | Java
+Python | Java | JavaScript
 
 **Web Technologies**
 
-HTML | CSS | JavaScript
+HTML | CSS
 
 **Frameworks & Backend**
 
@@ -46,29 +45,48 @@ Git | GitHub | VS Code
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-- **Smart Hostel Management System** – Hostel management platform with student and admin modules.
-- **Agriculture Web Application** – Web-based application developed using MERN stack.
-- **Student Registration System** – Student information management application.
-- **Employee Management System** – Employee record management application.
+### 🤖 AI & Machine Learning Projects
+
+- **[NextWord-AI](https://github.com/Sowbakyavathi/NextWord-AI)** – Transformer-based next-token prediction using self-attention.
+- **[NeuroVision-AI](https://github.com/Sowbakyavathi/NeuroVision-AI)** – ANN Binary Classification using the make_moons Dataset.
+- **[PawSense-AI](https://github.com/Sowbakyavathi/PawSense-AI)** – Dog–Cat Image Classification Using a Three-Layer CNN.
+
+### 💻 Web Development Projects
+
+- **[Smart Hostel Portal](https://github.com/Sowbakyavathi/smart_hostel_portal)** – Hostel management web application.
+- **[Bloom Haven Flower Shop](https://github.com/Sowbakyavathi/Bloom-Haven-FlowerShop)** – Online flower shop created using HTML and CSS.
+- **[Agriculture Web Application](https://github.com/Sowbakyavathi/FSD-project)** – Agriculture-focused web application.
+- **[TodoApp](https://github.com/Sowbakyavathi/Webproject)** – JavaScript-based task management application.
+- **[kitproject](https://github.com/Sowbakyavathi/kitproject)** – JavaScript project.
 
 ---
 
 ## 💻 Coding Profiles
 
-- [LeetCode](https://leetcode.com/)
-- [CodeChef](https://www.codechef.com/)
-- [Codeforces](https://codeforces.com/)
-- [Codolio](https://codolio.com/)
+- 🟡 [LeetCode](https://leetcode.com/u/Sowbakyavathi/)
+- 🍜 [CodeChef](https://www.codechef.com/users/kit28adb309)
+- 📊 [Codolio](https://codolio.com/profile/Sowbakyavathi_kit308)
+
+---
+
+## 🎓 Education
+
+**B.Tech – Artificial Intelligence and Data Science**
+
+KIT – Kalaignarkarunanidhi Institute of Technology
+
+2024 – 2028
 
 ---
 
 ## 🌐 Connect With Me
 
-- LinkedIn: [Sowbakyavathi](https://linkedin.com/in/sowbakyavathi-r)
-- GitHub: [Sowbakyavathi](https://github.com/Sowbakyavathi)
+- 💼 LinkedIn: [Sowbakyavathi](https://www.linkedin.com/in/sowbakyavathi-r)
+- 🐙 GitHub: [Sowbakyavathi](https://github.com/Sowbakyavathi)
+- 📊 Codolio: [Sowbakyavathi](https://codolio.com/profile/Sowbakyavathi_kit308)
 
 ---
 
-⭐ *Always learning, building and improving!* 
+### ⭐ Always Learning | Building | Improving

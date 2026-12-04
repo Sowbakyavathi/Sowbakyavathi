@@ -189,14 +189,13 @@ Web development project.
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sowbakyavathi&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&include_all_commits=true" width="49%" alt="GitHub Stats"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Sowbakyavathi&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" width="49%" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sowbakyavathi&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" width="49%" alt="Top Languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sowbakyavathi&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" width="49%" alt="Top Languages"/>
 
 </div>
 
@@ -204,9 +203,10 @@ Web development project.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sowbakyavathi&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sowbakyavathi&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
 
 </div>
+
 
 
 ## 🐍 Contribution Snake

@@ -1,9 +1,11 @@
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20,24&text=Sowbakyavathi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%26%20Data%20Science&descAlignY=58&descSize=16" width="100%" alt="Purple Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=220&color=gradient&customColorList=6,11,20,24&text=Sowbakyavathi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%26%20Data%20Science&descAlignY=58&descSize=16" width="100%" alt="Purple Profile Banner"/>
 
 </div>
+
 
 
 # Hey there, I'm Sowbakyavathi! 👋

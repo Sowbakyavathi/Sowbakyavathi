@@ -1,10 +1,10 @@
 
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=220&color=gradient&customColorList=6,11,20,24&text=Sowbakyavathi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%26%20Data%20Science&descAlignY=58&descSize=16" width="100%" alt="Purple Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A6A0DAD%2C100%3AC084FC&height=220&section=header&text=Sowbakyavathi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20and%20Data%20Science&descAlignY=58&descSize=16" width="100%" alt="Purple Profile Banner"/>
 
 </div>
+
 
 
 

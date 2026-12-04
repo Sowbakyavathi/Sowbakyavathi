@@ -209,17 +209,6 @@ Web development project.
 </div>
 
 
-
-## 🌷 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sowbakyavathi&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">

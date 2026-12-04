@@ -218,62 +218,14 @@ Web development project.
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake.svg"
+      width="100%" alt="GitHub Contribution Snake">
+  </picture>
 </div>
 
-<!--
-GITHUB CONTRIBUTION SNAKE SETUP
-
-Create:
-.github/workflows/snake.yml
-
-Paste this workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: Sowbakyavathi
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-SETUP:
-
-1. Open repository Settings.
-2. Select Actions → General.
-3. Enable Read and write permissions.
-4. Save the settings.
-5. Open Actions.
-6. Select Generate Contribution Snake.
-7. Click Run workflow.
-8. Wait for successful execution.
-9. Check whether the output branch exists.
--->
-
----
 
 ## 🧩 Coding Profiles
 

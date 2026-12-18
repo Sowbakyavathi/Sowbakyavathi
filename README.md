@@ -1,12 +1,6 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20,24&text=Sowbakyavathi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20and%20Data%20Science&descAlignY=58&descSize=16" width="100%" alt="Purple Profile Banner"/>
-
-</div>
-
-
-
 
 # Hey there, I'm Sowbakyavathi! 👋
 
@@ -37,11 +31,11 @@
 - 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
 - 🏫 KIT – Kalaignarkarunanidhi Institute of Technology.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🧠 Exploring Generative AI and Natural Language Processing.
+- 🧠 Exploring Deep Learning, Generative AI and NLP.
 - 💻 Learning Python, Java and Data Structures & Algorithms.
 - 📊 Interested in Data Science and intelligent systems.
-- 🌐 Exploring Full Stack Development.
-- 🧩 Practising problem-solving on coding platforms.
+- 🌐 Exploring Web Development.
+- 🧩 Practising problem-solving on LeetCode and CodeChef.
 - 🚀 Building practical projects to strengthen my technical skills.
 - 🎯 Aspiring to become an AI Engineer.
 
@@ -51,7 +45,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/Sowbakyavathi.png" width="220" alt="Sowbakyavathi's Profile Picture"/>
+<img src="https://github.com/Sowbakyavathi.png" width="200" alt="Sowbakyavathi's Profile Picture"/>
 
 <br/><br/>
 
@@ -73,7 +67,7 @@
 
 ### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,flask,react,nodejs,express" alt="Web Development"/>
+<img src="https://skillicons.dev/icons?i=html,css" alt="Web Development"/>
 
 ### Database Management
 
@@ -81,15 +75,16 @@
 
 ### Developer Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Developer Tools"/>
 
 ### Areas of Interest
 
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-EF93C4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-F8BBD0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative%20AI-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Science-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-F8BBD0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative%20AI-EF93C4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Science-F8BBD0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-FF69B4?style=for-the-badge"/>
 
 </div>
 
@@ -103,24 +98,28 @@
 <tr>
 <td width="50%" align="center">
 
-### 🤖 NextWord AI
+### 🤖 Transformer Next-Character Prediction
 
-AI-based project.
+Character-level next-token prediction using a Transformer model and PyTorch.
 
-<a href="https://github.com/Sowbakyavathi/NextWord-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="NextWord AI"/>
+**Technologies:** Python | PyTorch | Transformer
+
+<a href="https://github.com/Sowbakyavathi/Transformer-Next-Character-Prediction">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View Transformer Project"/>
 </a>
 
 </td>
 
 <td width="50%" align="center">
 
-### 🧠 NeuroVision AI
+### 🐶 CNN Dog vs Cat Classification
 
-AI-based project.
+Image classification of dogs and cats using a Convolutional Neural Network.
 
-<a href="https://github.com/Sowbakyavathi/NeuroVision-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="NeuroVision AI"/>
+**Technologies:** Python | PyTorch | CNN
+
+<a href="https://github.com/Sowbakyavathi/CNN-Dog-Cat-Classification">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View CNN Project"/>
 </a>
 
 </td>
@@ -129,12 +128,14 @@ AI-based project.
 <tr>
 <td width="50%" align="center">
 
-### 🐾 PawSense AI
+### 🧠 ANN Make Moons Classification
 
-AI-based project.
+Binary classification using an Artificial Neural Network on the Make Moons dataset.
 
-<a href="https://github.com/Sowbakyavathi/PawSense-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="PawSense AI"/>
+**Technologies:** Python | PyTorch | ANN
+
+<a href="https://github.com/Sowbakyavathi/ANN-Make-Moons-Classification">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View ANN Project"/>
 </a>
 
 </td>
@@ -143,10 +144,12 @@ AI-based project.
 
 ### 🏫 Smart Hostel Portal
 
-Hostel management application.
+A web-based hostel management application.
+
+**Technologies:** HTML
 
 <a href="https://github.com/Sowbakyavathi/smart_hostel_portal">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Smart Hostel Portal"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View Hostel Project"/>
 </a>
 
 </td>
@@ -155,24 +158,28 @@ Hostel management application.
 <tr>
 <td width="50%" align="center">
 
-### 🌷 Bloom Haven
+### 🌷 Bloom Haven FlowerShop
 
-Flower shop web project.
+An online flower shop website created using HTML and CSS.
+
+**Technologies:** HTML | CSS
 
 <a href="https://github.com/Sowbakyavathi/Bloom-Haven-FlowerShop">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Bloom Haven"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View Bloom Haven"/>
 </a>
 
 </td>
 
 <td width="50%" align="center">
 
-### 💻 Full Stack Project
+### 🌱 Agriculture Web Application
 
-Web development project.
+A web development project focused on agriculture.
+
+**Technologies:** JavaScript
 
 <a href="https://github.com/Sowbakyavathi/FSD-project">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Full Stack Project"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View Agriculture Project"/>
 </a>
 
 </td>
@@ -182,7 +189,7 @@ Web development project.
 <br/>
 
 <a href="https://github.com/Sowbakyavathi?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories"/>
 </a>
 
 </div>
@@ -199,6 +206,8 @@ Web development project.
 
 </div>
 
+---
+
 ## 🌷 Contribution Activity
 
 <div align="center">
@@ -207,19 +216,20 @@ Web development project.
 
 </div>
 
-
+---
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake.svg"
-      width="100%" alt="GitHub Contribution Snake">
-  </picture>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/Sowbakyavathi/Sowbakyavathi/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+</picture>
+
 </div>
 
+---
 
 ## 🧩 Coding Profiles
 
@@ -249,7 +259,7 @@ Web development project.
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:kit28.24bad309@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
@@ -274,7 +284,6 @@ Feel free to explore my repositories and connect with me.
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=120&section=footer&animation=fadeIn" width="100%" alt="Purple Waving Footer"/>
-
 
 **Made with 💗 by Sowbakyavathi**
 
